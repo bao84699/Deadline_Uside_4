@@ -782,6 +782,7 @@ footer .container {
     transition: all 0.3s ease;
     cursor: pointer;
     font-family: "MALI-bold";
+    text-align: center;
 }
 .navigation:hover {
     color: #ffd700;
